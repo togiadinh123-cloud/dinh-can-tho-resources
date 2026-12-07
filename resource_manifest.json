@@ -1,0 +1,3736 @@
+{
+    "buildId": "20261207_003958",
+    "baseDownloadUrl": "https://github.com/togiadinh123-cloud/dinh-can-tho-resources/releases/download/v1.0.0",
+    "sharedBundleFile": "z00_shared_mats.bundle",
+    "sharedIsDirectLz4": false,
+    "sharedBytes": 47056648,
+    "sharedSha256": "55512799a4c139d7cf6e6f875dadad8ebccc8df3a0bf5326817530b90bf812f5",
+    "totalDownloadBytes": 372445717,
+    "zones": [
+        {
+            "id": "z01_nk_waterfront",
+            "bundleFile": "z01_nk_waterfront.bundle",
+            "prefabAsset": "Assets/StreamingZonePrefabs/z01_nk_waterfront/z01_nk_waterfront_c000_NK_03_CauDiBo_Lotu.prefab",
+            "chunks": [
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z01_nk_waterfront/z01_nk_waterfront_c000_NK_03_CauDiBo_Lotu.prefab",
+                    "center": {
+                        "x": -386.13189697265627,
+                        "y": 42.04999923706055,
+                        "z": -643.8011474609375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z01_nk_waterfront/z01_nk_waterfront_c001_MobileTile_1_3_NK_.prefab",
+                    "center": {
+                        "x": -99.0,
+                        "y": 9.8100004196167,
+                        "z": -501.98309326171877
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z01_nk_waterfront/z01_nk_waterfront_c002_MobileTile_2_3_NK_.prefab",
+                    "center": {
+                        "x": -277.1639709472656,
+                        "y": 26.29599952697754,
+                        "z": -391.2037353515625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z01_nk_waterfront/z01_nk_waterfront_c003_NK_08_Botanical_Tr.prefab",
+                    "center": {
+                        "x": -230.3545684814453,
+                        "y": 6.545554161071777,
+                        "z": -417.64678955078127
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z01_nk_waterfront/z01_nk_waterfront_c004_NK_07_MekongBoats_.prefab",
+                    "center": {
+                        "x": -161.99278259277345,
+                        "y": 1.187650203704834,
+                        "z": -362.83551025390627
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z01_nk_waterfront/z01_nk_waterfront_c005_MobileTile_0_3_NK_.prefab",
+                    "center": {
+                        "x": 164.7667999267578,
+                        "y": 9.802977561950684,
+                        "z": -395.4905090332031
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z01_nk_waterfront/z01_nk_waterfront_c006_NK_08_Botanical_Tr.prefab",
+                    "center": {
+                        "x": 163.71009826660157,
+                        "y": 6.7958807945251469,
+                        "z": -395.9360046386719
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z01_nk_waterfront/z01_nk_waterfront_c007_NK_04_ChoCo_1915_C.prefab",
+                    "center": {
+                        "x": 5.421630859375,
+                        "y": 8.175000190734864,
+                        "z": -31.730743408203126
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z01_nk_waterfront/z01_nk_waterfront_c008_NK_08_Botanical_Tr.prefab",
+                    "center": {
+                        "x": -424.3731689453125,
+                        "y": 5.962688446044922,
+                        "z": 211.40565490722657
+                    }
+                }
+            ],
+            "title": "Bến Ninh Kiều, Du Thuyền & Chợ Cổ",
+            "priority": 0,
+            "boundsCenter": {
+                "x": -259.23626708984377,
+                "y": 42.04999923706055,
+                "z": -207.49530029296876
+            },
+            "boundsSize": {
+                "x": 1249.23974609375,
+                "y": 169.10000610351563,
+                "z": 1287.0069580078125
+            },
+            "keepAlwaysLoaded": true,
+            "isDirectLz4": false,
+            "fileBytes": 7892293,
+            "sha256": "cddbdd0a2c4c23d7ee18714bae23f3892da60d02380c0b5e9814906990dabb23"
+        },
+        {
+            "id": "z02_skyline",
+            "bundleFile": "z02_skyline.bundle",
+            "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c000_MobileTile_4_5_01_.prefab",
+            "chunks": [
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c000_MobileTile_4_5_01_.prefab",
+                    "center": {
+                        "x": -430.0,
+                        "y": 66.87999725341797,
+                        "z": -370.0
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c001_MobileTile_5_2_01_.prefab",
+                    "center": {
+                        "x": 1088.744140625,
+                        "y": 16.60224723815918,
+                        "z": 724.3233032226563
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c002_MobileTile_5_5_01_.prefab",
+                    "center": {
+                        "x": 1850.67529296875,
+                        "y": -0.6700000762939453,
+                        "z": 3899.916259765625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c003_MobileTile_8_6_01_.prefab",
+                    "center": {
+                        "x": 2224.36669921875,
+                        "y": 0.13500000536441804,
+                        "z": -1017.4771118164063
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c004_MobileTile_8_28_01.prefab",
+                    "center": {
+                        "x": -1518.320556640625,
+                        "y": 0.13500000536441804,
+                        "z": 5670.4208984375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c005_MobileTile_8_27_01.prefab",
+                    "center": {
+                        "x": -1481.5546875,
+                        "y": 0.13500000536441804,
+                        "z": 4897.986328125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c006_MobileTile_7_27_01.prefab",
+                    "center": {
+                        "x": -731.231689453125,
+                        "y": 0.13500000536441804,
+                        "z": 4876.34619140625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c007_MobileTile_1_20_01.prefab",
+                    "center": {
+                        "x": -32.46256637573242,
+                        "y": 0.13500000536441804,
+                        "z": 4168.09375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c008_MobileTile_0_20_01.prefab",
+                    "center": {
+                        "x": 699.3743286132813,
+                        "y": 0.13500000536441804,
+                        "z": 3480.31787109375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c009_MobileTile_2_13_01.prefab",
+                    "center": {
+                        "x": 1029.971435546875,
+                        "y": 38.25,
+                        "z": 2141.64306640625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c010_MobileTile_7_11_01.prefab",
+                    "center": {
+                        "x": 1937.228271484375,
+                        "y": 21.43998146057129,
+                        "z": 2265.022705078125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c011_MobileTile_8_20_01.prefab",
+                    "center": {
+                        "x": -1967.9039306640625,
+                        "y": 0.13500000536441804,
+                        "z": 3494.1728515625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c012_MobileTile_12_13_0.prefab",
+                    "center": {
+                        "x": -2481.2607421875,
+                        "y": 0.13500000536441804,
+                        "z": 2554.676513671875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c013_MobileTile_4_13_01.prefab",
+                    "center": {
+                        "x": -776.9739990234375,
+                        "y": 0.13500000536441804,
+                        "z": 2025.82958984375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c014_MobileTile_5_6_01_.prefab",
+                    "center": {
+                        "x": -725.3065185546875,
+                        "y": 0.13500000536441804,
+                        "z": 766.1980590820313
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c015_MobileTile_8_4_01_.prefab",
+                    "center": {
+                        "x": -1882.0516357421875,
+                        "y": 81.79052734375,
+                        "z": 289.9300537109375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c016_MobileTile_9_12_01.prefab",
+                    "center": {
+                        "x": -1618.241943359375,
+                        "y": 0.13500000536441804,
+                        "z": -2337.5166015625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c017_MobileTile_9_0_01_.prefab",
+                    "center": {
+                        "x": 2100.880615234375,
+                        "y": 0.13500000536441804,
+                        "z": 558.2396240234375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c018_MobileTile_3_8_01_.prefab",
+                    "center": {
+                        "x": 2002.28369140625,
+                        "y": 0.13500000536441804,
+                        "z": 805.62744140625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c019_MobileTile_26_2_01.prefab",
+                    "center": {
+                        "x": 4905.0625,
+                        "y": 0.12999999523162843,
+                        "z": 705.0319213867188
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c020_MobileTile_28_6_01.prefab",
+                    "center": {
+                        "x": 6303.5625,
+                        "y": 0.13500000536441804,
+                        "z": 700.2930297851563
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c021_MobileTile_32_7_01.prefab",
+                    "center": {
+                        "x": 6510.76171875,
+                        "y": 0.13500000536441804,
+                        "z": 1410.7984619140625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c022_MobileTile_29_1_01.prefab",
+                    "center": {
+                        "x": 6300.583984375,
+                        "y": 0.13500000536441804,
+                        "z": -699.8689575195313
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c023_MobileTile_27_1_01.prefab",
+                    "center": {
+                        "x": 4899.177734375,
+                        "y": 0.13500000536441804,
+                        "z": -555.0798950195313
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c024_MobileTile_20_7_01.prefab",
+                    "center": {
+                        "x": 3499.68505859375,
+                        "y": 0.13500000536441804,
+                        "z": -1220.96044921875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c025_MobileTile_36_8_01.prefab",
+                    "center": {
+                        "x": 7391.0087890625,
+                        "y": 0.13500000536441804,
+                        "z": -1724.4315185546875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c026_MobileTile_19_9_01.prefab",
+                    "center": {
+                        "x": 3536.404541015625,
+                        "y": 0.13500000536441804,
+                        "z": -1894.0718994140625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c027_MobileTile_25_49_0.prefab",
+                    "center": {
+                        "x": 4661.654296875,
+                        "y": 0.13500000536441804,
+                        "z": 9898.0947265625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c028_MobileTile_21_48_0.prefab",
+                    "center": {
+                        "x": 4242.248046875,
+                        "y": 0.13500000536441804,
+                        "z": 9696.22265625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c029_MobileTile_20_48_0.prefab",
+                    "center": {
+                        "x": 3591.3388671875,
+                        "y": 0.13500000536441804,
+                        "z": 9094.5146484375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c030_MobileTile_16_41_0.prefab",
+                    "center": {
+                        "x": 3499.254150390625,
+                        "y": 0.13500000536441804,
+                        "z": 7697.845703125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c031_MobileTile_13_50_0.prefab",
+                    "center": {
+                        "x": 2725.24609375,
+                        "y": 0.13500000536441804,
+                        "z": 9942.1650390625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c032_MobileTile_14_50_0.prefab",
+                    "center": {
+                        "x": 2888.56591796875,
+                        "y": 0.13500000536441804,
+                        "z": 9932.6796875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c033_MobileTile_13_40_0.prefab",
+                    "center": {
+                        "x": 2223.054931640625,
+                        "y": 0.13500000536441804,
+                        "z": 7705.6630859375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c034_MobileTile_9_42_01.prefab",
+                    "center": {
+                        "x": 2025.4931640625,
+                        "y": 0.13500000536441804,
+                        "z": 9100.240234375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c035_MobileTile_6_43_01.prefab",
+                    "center": {
+                        "x": 794.8511352539063,
+                        "y": 0.13500000536441804,
+                        "z": 9103.818359375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c036_MobileTile_5_41_01.prefab",
+                    "center": {
+                        "x": 678.8927001953125,
+                        "y": 0.13500000536441804,
+                        "z": 7700.33642578125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c037_MobileTile_4_27_01.prefab",
+                    "center": {
+                        "x": 728.1408081054688,
+                        "y": 0.13500000536441804,
+                        "z": 4903.15576171875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c038_MobileTile_4_28_01.prefab",
+                    "center": {
+                        "x": 930.8189697265625,
+                        "y": 0.13500000536441804,
+                        "z": 6299.68896484375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c039_MobileTile_1_38_01.prefab",
+                    "center": {
+                        "x": -701.163818359375,
+                        "y": 0.13500000536441804,
+                        "z": 8078.375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c040_MobileTile_3_42_01.prefab",
+                    "center": {
+                        "x": -837.32861328125,
+                        "y": 0.13500000536441804,
+                        "z": 9099.3974609375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c041_MobileTile_7_49_01.prefab",
+                    "center": {
+                        "x": -698.4310302734375,
+                        "y": 0.13500000536441804,
+                        "z": 9989.1953125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c042_MobileTile_8_49_01.prefab",
+                    "center": {
+                        "x": -1585.25,
+                        "y": 0.13500000536441804,
+                        "z": 10085.7822265625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c043_MobileTile_16_34_0.prefab",
+                    "center": {
+                        "x": 3501.0126953125,
+                        "y": 0.13500000536441804,
+                        "z": 6303.556640625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c044_MobileTile_18_27_0.prefab",
+                    "center": {
+                        "x": 3384.9404296875,
+                        "y": 0.13500000536441804,
+                        "z": 4893.93310546875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c045_MobileTile_19_20_0.prefab",
+                    "center": {
+                        "x": 3412.612060546875,
+                        "y": 0.13500000536441804,
+                        "z": 3529.55078125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c046_MobileTile_7_27_01.prefab",
+                    "center": {
+                        "x": 2100.124755859375,
+                        "y": 0.13500000536441804,
+                        "z": 4899.6796875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c047_MobileTile_7_28_01.prefab",
+                    "center": {
+                        "x": 2100.1923828125,
+                        "y": 0.13500000536441804,
+                        "z": 6291.734375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c048_MobileTile_21_41_0.prefab",
+                    "center": {
+                        "x": 4314.93603515625,
+                        "y": 0.13500000536441804,
+                        "z": 7698.50634765625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c049_MobileTile_7_20_01.prefab",
+                    "center": {
+                        "x": 2100.515625,
+                        "y": 0.13500000536441804,
+                        "z": 3590.248779296875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c050_MobileTile_8_38_01.prefab",
+                    "center": {
+                        "x": -1544.401123046875,
+                        "y": 0.13500000536441804,
+                        "z": 7763.44287109375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c051_MobileTile_3_49_01.prefab",
+                    "center": {
+                        "x": 383.4763488769531,
+                        "y": 0.13500000536441804,
+                        "z": 9978.2919921875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c052_MobileTile_26_9_01.prefab",
+                    "center": {
+                        "x": 4906.41748046875,
+                        "y": 0.13500000536441804,
+                        "z": -1987.099853515625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c053_MobileTile_28_9_01.prefab",
+                    "center": {
+                        "x": 6301.2470703125,
+                        "y": 0.13500000536441804,
+                        "z": -1892.186767578125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c054_MobileTile_38_5_01.prefab",
+                    "center": {
+                        "x": 7387.9462890625,
+                        "y": 0.13500000536441804,
+                        "z": 759.2672119140625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c055_MobileTile_20_0_01.prefab",
+                    "center": {
+                        "x": 3500.740966796875,
+                        "y": 0.1300000101327896,
+                        "z": 735.9528198242188
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c056_MobileTile_28_31_0.prefab",
+                    "center": {
+                        "x": 6302.94189453125,
+                        "y": 0.13500000536441804,
+                        "z": 6294.04638671875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c057_MobileTile_32_27_0.prefab",
+                    "center": {
+                        "x": 6504.45654296875,
+                        "y": 0.13500000536441804,
+                        "z": 4955.7724609375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c058_MobileTile_38_29_0.prefab",
+                    "center": {
+                        "x": 7373.84619140625,
+                        "y": 0.13500000536441804,
+                        "z": 6320.66845703125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c059_MobileTile_35_4_01.prefab",
+                    "center": {
+                        "x": 7174.115234375,
+                        "y": 0.13500000536441804,
+                        "z": -988.850830078125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c060_MobileTile_38_46_0.prefab",
+                    "center": {
+                        "x": 7389.19873046875,
+                        "y": 0.13500000536441804,
+                        "z": 9040.494140625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c061_MobileTile_34_17_0.prefab",
+                    "center": {
+                        "x": 6735.29296875,
+                        "y": 0.13500000536441804,
+                        "z": 3543.7099609375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c062_MobileTile_37_18_0.prefab",
+                    "center": {
+                        "x": 7265.76708984375,
+                        "y": 0.13500000536441804,
+                        "z": 3555.11865234375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c063_MobileTile_26_7_01.prefab",
+                    "center": {
+                        "x": 4916.84423828125,
+                        "y": 0.13500000536441804,
+                        "z": 2099.527099609375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c064_MobileTile_33_50_0.prefab",
+                    "center": {
+                        "x": 6769.96630859375,
+                        "y": 0.13500000536441804,
+                        "z": 9989.2744140625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c065_MobileTile_34_48_0.prefab",
+                    "center": {
+                        "x": 6915.88037109375,
+                        "y": 0.13500000536441804,
+                        "z": 9097.380859375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c066_MobileTile_34_41_0.prefab",
+                    "center": {
+                        "x": 6319.33056640625,
+                        "y": 0.13500000536441804,
+                        "z": 7702.63037109375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c067_MobileTile_27_31_0.prefab",
+                    "center": {
+                        "x": 4902.49365234375,
+                        "y": 0.13500000536441804,
+                        "z": 6305.947265625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c068_MobileTile_25_27_0.prefab",
+                    "center": {
+                        "x": 5098.0869140625,
+                        "y": 0.13500000536441804,
+                        "z": 4942.03173828125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c069_MobileTile_38_35_0.prefab",
+                    "center": {
+                        "x": 7382.08349609375,
+                        "y": 0.13500000536441804,
+                        "z": 7330.21435546875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c070_MobileTile_20_7_01.prefab",
+                    "center": {
+                        "x": 3868.150390625,
+                        "y": 8.388672828674317,
+                        "z": 2308.953857421875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z02_skyline/z02_skyline_c071_Terrain_Islands_An.prefab",
+                    "center": {
+                        "x": -2404.50439453125,
+                        "y": 0.0,
+                        "z": -299.45849609375
+                    }
+                }
+            ],
+            "title": "Sông Hậu, Cầu Cần Thơ & Cù lao",
+            "priority": 1,
+            "boundsCenter": {
+                "x": 1587.75,
+                "y": 81.66261291503906,
+                "z": 2815.0009765625
+            },
+            "boundsSize": {
+                "x": 12495.5,
+                "y": 248.83688354492188,
+                "z": 14830.001953125
+            },
+            "keepAlwaysLoaded": true,
+            "isDirectLz4": false,
+            "fileBytes": 7313836,
+            "sha256": "64e5e77d2e7dbab771d292cfd10f3041aaa491392bbf1b60cc96cec2328837db"
+        },
+        {
+            "id": "z03_nk_downtown",
+            "bundleFile": "z03_nk_downtown.bundle",
+            "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c000_MobileTile_0_1_NK_.prefab",
+            "chunks": [
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c000_MobileTile_0_1_NK_.prefab",
+                    "center": {
+                        "x": 106.68310546875,
+                        "y": 32.52000045776367,
+                        "z": -104.74014282226563
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c001_MobileTile_0_2_NK_.prefab",
+                    "center": {
+                        "x": 102.31187438964844,
+                        "y": 11.244999885559082,
+                        "z": -307.2160339355469
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c002_MobileTile_0_3_NK_.prefab",
+                    "center": {
+                        "x": 94.85187530517578,
+                        "y": 11.244999885559082,
+                        "z": -496.19549560546877
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c003_MobileTile_1_2_NK_.prefab",
+                    "center": {
+                        "x": 301.76300048828127,
+                        "y": 11.244999885559082,
+                        "z": -301.1900939941406
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c004_MobileTile_1_1_NK_.prefab",
+                    "center": {
+                        "x": 317.604248046875,
+                        "y": 11.244999885559082,
+                        "z": -99.04681396484375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c005_MobileTile_2_2_NK_.prefab",
+                    "center": {
+                        "x": 491.31072998046877,
+                        "y": 11.069999694824219,
+                        "z": -183.62353515625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c006_MobileTile_0_4_NK_.prefab",
+                    "center": {
+                        "x": 296.7819519042969,
+                        "y": 11.069999694824219,
+                        "z": -590.23876953125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c007_MobileTile_1_4_NK_.prefab",
+                    "center": {
+                        "x": 438.4667053222656,
+                        "y": 11.069999694824219,
+                        "z": -514.3018188476563
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c008_MobileTile_1_1_NK_.prefab",
+                    "center": {
+                        "x": 304.24786376953127,
+                        "y": 9.5600004196167,
+                        "z": -96.7394790649414
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c009_MobileTile_0_1_NK_.prefab",
+                    "center": {
+                        "x": 94.3703384399414,
+                        "y": 9.5600004196167,
+                        "z": -200.9305877685547
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c010_MobileTile_0_2_NK_.prefab",
+                    "center": {
+                        "x": 602.5768432617188,
+                        "y": 9.46500015258789,
+                        "z": -778.8161010742188
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c011_MobileTile_4_7_05_.prefab",
+                    "center": {
+                        "x": 870.95703125,
+                        "y": 9.915653228759766,
+                        "z": -737.7693481445313
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c012_MobileTile_1_1_NK_.prefab",
+                    "center": {
+                        "x": -23.347484588623048,
+                        "y": 11.235000610351563,
+                        "z": -109.28701782226563
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c013_MobileTile_1_2_NK_.prefab",
+                    "center": {
+                        "x": -76.04951477050781,
+                        "y": 20.8700008392334,
+                        "z": -281.31561279296877
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c014_MobileTile_1_3_NK_.prefab",
+                    "center": {
+                        "x": -184.9479522705078,
+                        "y": 42.30000305175781,
+                        "z": -575.97705078125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c015_MobileTile_0_1_NK_.prefab",
+                    "center": {
+                        "x": 111.44794464111328,
+                        "y": 11.235000610351563,
+                        "z": 364.38275146484377
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c016_MobileTile_0_0_NK_.prefab",
+                    "center": {
+                        "x": 111.79444122314453,
+                        "y": 11.235000610351563,
+                        "z": 109.51887512207031
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c017_MobileTile_1_0_NK_.prefab",
+                    "center": {
+                        "x": 414.8851318359375,
+                        "y": 11.244999885559082,
+                        "z": 274.6960144042969
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c018_MobileTile_0_0_NK_.prefab",
+                    "center": {
+                        "x": 97.59254455566406,
+                        "y": 9.5600004196167,
+                        "z": 94.92821502685547
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c019_MobileTile_1_0_NK_.prefab",
+                    "center": {
+                        "x": 302.3059387207031,
+                        "y": 9.5600004196167,
+                        "z": 96.72454071044922
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c020_MobileTile_2_0_NK_.prefab",
+                    "center": {
+                        "x": 266.3118896484375,
+                        "y": 9.5600004196167,
+                        "z": 178.64662170410157
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c021_MobileTile_1_1_NK_.prefab",
+                    "center": {
+                        "x": 754.0418090820313,
+                        "y": 9.46500015258789,
+                        "z": 250.85995483398438
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c022_MobileTile_2_1_NK_.prefab",
+                    "center": {
+                        "x": -155.9920654296875,
+                        "y": 9.545000076293946,
+                        "z": 198.94593811035157
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c023_MobileTile_4_8_05_.prefab",
+                    "center": {
+                        "x": 957.3465576171875,
+                        "y": 10.479999542236329,
+                        "z": -1568.3709716796875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z03_nk_downtown/z03_nk_downtown_c024_Hero_San_Van_Dong_.prefab",
+                    "center": {
+                        "x": -196.0,
+                        "y": 19.399999618530275,
+                        "z": -1572.0
+                    }
+                }
+            ],
+            "title": "Phố Cổ Hai Bà Trưng & Trung Tâm NK",
+            "priority": 2,
+            "boundsCenter": {
+                "x": 442.81805419921877,
+                "y": 42.30000305175781,
+                "z": -612.6663818359375
+            },
+            "boundsSize": {
+                "x": 1792.0513916015625,
+                "y": 164.60000610351563,
+                "z": 2483.151123046875
+            },
+            "keepAlwaysLoaded": false,
+            "isDirectLz4": false,
+            "fileBytes": 24512344,
+            "sha256": "404699a0f53ef4d16de1125ba1ee40997e1d6d0b49f3165a377442e72b3030fb"
+        },
+        {
+            "id": "z04_roads_center",
+            "bundleFile": "z04_roads_center.bundle",
+            "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c000_MobileTile_5_5_02_.prefab",
+            "chunks": [
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c000_MobileTile_5_5_02_.prefab",
+                    "center": {
+                        "x": 700.6859741210938,
+                        "y": 1.2506158351898194,
+                        "z": -698.9766235351563
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c001_MobileTile_3_1_05_.prefab",
+                    "center": {
+                        "x": 800.3786010742188,
+                        "y": 8.036982536315918,
+                        "z": -100.1655502319336
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c002_MobileTile_4_2_05_.prefab",
+                    "center": {
+                        "x": 971.4727783203125,
+                        "y": 8.05495548248291,
+                        "z": -275.2765197753906
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c003_MobileTile_6_2_05_.prefab",
+                    "center": {
+                        "x": 1377.853759765625,
+                        "y": 9.823953628540039,
+                        "z": -336.3605651855469
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c004_MobileTile_6_3_05_.prefab",
+                    "center": {
+                        "x": 1336.5484619140625,
+                        "y": 9.861076354980469,
+                        "z": -501.7807922363281
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c005_MobileTile_6_4_05_.prefab",
+                    "center": {
+                        "x": 1264.05322265625,
+                        "y": 9.82848072052002,
+                        "z": -699.4630737304688
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c006_MobileTile_6_5_05_.prefab",
+                    "center": {
+                        "x": 1921.646484375,
+                        "y": 9.759013175964356,
+                        "z": 412.52294921875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c007_MobileTile_9_4_02_.prefab",
+                    "center": {
+                        "x": 2055.869140625,
+                        "y": 8.967702865600586,
+                        "z": -699.7134399414063
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c008_MobileTile_7_2_05_.prefab",
+                    "center": {
+                        "x": 1434.017822265625,
+                        "y": 9.862654685974121,
+                        "z": -297.17034912109377
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c009_MobileTile_3_7_02_.prefab",
+                    "center": {
+                        "x": -468.5001220703125,
+                        "y": 0.9747921228408814,
+                        "z": 2006.577392578125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c010_MobileTile_4_6_02_.prefab",
+                    "center": {
+                        "x": -693.1927490234375,
+                        "y": 1.1037911176681519,
+                        "z": 807.115966796875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c011_MobileTile_4_12_02.prefab",
+                    "center": {
+                        "x": 598.5917358398438,
+                        "y": 2.5185022354125978,
+                        "z": 2057.740234375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c012_MobileTile_19_22_0.prefab",
+                    "center": {
+                        "x": 3482.5087890625,
+                        "y": 1.1065857410430909,
+                        "z": 4856.0546875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c013_MobileTile_17_2_02.prefab",
+                    "center": {
+                        "x": 3498.6279296875,
+                        "y": 1.094191551208496,
+                        "z": 563.075439453125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c014_MobileTile_13_5_02.prefab",
+                    "center": {
+                        "x": 2100.920654296875,
+                        "y": 9.342018127441407,
+                        "z": 699.2883911132813
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c015_MobileTile_21_2_02.prefab",
+                    "center": {
+                        "x": 4870.970703125,
+                        "y": 1.0932334661483765,
+                        "z": 701.6961059570313
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c016_MobileTile_26_7_02.prefab",
+                    "center": {
+                        "x": 4874.5654296875,
+                        "y": 1.0957036018371583,
+                        "z": 2093.29296875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c017_MobileTile_12_18_0.prefab",
+                    "center": {
+                        "x": 2059.1064453125,
+                        "y": 1.1033469438552857,
+                        "z": 3582.607666015625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c018_MobileTile_16_20_0.prefab",
+                    "center": {
+                        "x": 3397.3974609375,
+                        "y": 1.1060905456542969,
+                        "z": 3550.002685546875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c019_MobileTile_19_11_0.prefab",
+                    "center": {
+                        "x": 3913.49609375,
+                        "y": 0.8853635787963867,
+                        "z": -1908.3953857421875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c020_MobileTile_19_11_0.prefab",
+                    "center": {
+                        "x": 3869.486328125,
+                        "y": 1.1047052145004273,
+                        "z": 1848.730224609375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c021_MobileTile_31_11_0.prefab",
+                    "center": {
+                        "x": 6485.611328125,
+                        "y": 1.0931198596954346,
+                        "z": 2086.975830078125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c022_MobileTile_26_7_02.prefab",
+                    "center": {
+                        "x": 5063.751953125,
+                        "y": 1.085764765739441,
+                        "z": -703.0360717773438
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c023_MobileTile_25_8_02.prefab",
+                    "center": {
+                        "x": 5193.1708984375,
+                        "y": 1.3712108135223389,
+                        "z": -1697.978515625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c024_MobileTile_29_4_02.prefab",
+                    "center": {
+                        "x": 6368.9580078125,
+                        "y": 1.1248743534088135,
+                        "z": -353.923095703125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c025_MobileTile_27_35_0.prefab",
+                    "center": {
+                        "x": 4981.7919921875,
+                        "y": 0.6326861381530762,
+                        "z": 7692.3955078125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c026_MobileTile_10_19_0.prefab",
+                    "center": {
+                        "x": -2078.2724609375,
+                        "y": 1.0983127355575562,
+                        "z": 3655.869140625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c027_MobileTile_14_23_0.prefab",
+                    "center": {
+                        "x": -2361.37353515625,
+                        "y": 1.2221894264221192,
+                        "z": 4999.41650390625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c028_MobileTile_15_24_0.prefab",
+                    "center": {
+                        "x": -3162.60498046875,
+                        "y": 1.1541094779968262,
+                        "z": 5167.78857421875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c029_MobileTile_8_36_02.prefab",
+                    "center": {
+                        "x": -1846.269775390625,
+                        "y": 1.106723666191101,
+                        "z": 7635.44091796875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c030_MobileTile_5_45_02.prefab",
+                    "center": {
+                        "x": -984.5875854492188,
+                        "y": 1.1060584783554078,
+                        "z": 8941.681640625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c031_MobileTile_5_3_02_.prefab",
+                    "center": {
+                        "x": 699.3751831054688,
+                        "y": 6.933570861816406,
+                        "z": 700.0147094726563
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c032_MobileTile_6_2_05_.prefab",
+                    "center": {
+                        "x": 1274.42919921875,
+                        "y": 9.819948196411133,
+                        "z": 456.4738464355469
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c033_MobileTile_6_1_05_.prefab",
+                    "center": {
+                        "x": 1329.8876953125,
+                        "y": 9.834268569946289,
+                        "z": 299.90277099609377
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c034_MobileTile_6_0_05_.prefab",
+                    "center": {
+                        "x": 1370.266845703125,
+                        "y": 9.84385871887207,
+                        "z": 150.3865203857422
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c035_MobileTile_13_7_02.prefab",
+                    "center": {
+                        "x": -2544.439453125,
+                        "y": -0.20860625803470612,
+                        "z": -1397.3253173828125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c036_MobileTile_13_8_02.prefab",
+                    "center": {
+                        "x": -2540.98681640625,
+                        "y": 0.5852190256118774,
+                        "z": -1430.908203125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c037_MobileTile_7_7_02_.prefab",
+                    "center": {
+                        "x": 1809.08837890625,
+                        "y": 1.1236037015914918,
+                        "z": 2006.5125732421875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c038_MobileTile_37_8_02.prefab",
+                    "center": {
+                        "x": 7399.1279296875,
+                        "y": 1.2152787446975709,
+                        "z": -1748.83837890625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c039_MobileTile_37_4_02.prefab",
+                    "center": {
+                        "x": 7587.5302734375,
+                        "y": 0.4809901714324951,
+                        "z": 930.0172729492188
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c040_MobileTile_19_39_0.prefab",
+                    "center": {
+                        "x": 3363.420166015625,
+                        "y": 1.091681957244873,
+                        "z": 8022.71484375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c041_MobileTile_28_31_0.prefab",
+                    "center": {
+                        "x": 6126.39990234375,
+                        "y": 0.4728682041168213,
+                        "z": 6337.3623046875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c042_MobileTile_26_20_0.prefab",
+                    "center": {
+                        "x": 5256.15576171875,
+                        "y": 0.5391346216201782,
+                        "z": 4013.957275390625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c043_MobileTile_26_26_0.prefab",
+                    "center": {
+                        "x": 5076.41552734375,
+                        "y": 1.1065149307250977,
+                        "z": 4930.0322265625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c044_MobileTile_32_21_0.prefab",
+                    "center": {
+                        "x": 6165.763671875,
+                        "y": 1.4400279521942139,
+                        "z": 4892.908203125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c045_MobileTile_36_7_02.prefab",
+                    "center": {
+                        "x": 7281.615234375,
+                        "y": 0.4332180321216583,
+                        "z": -1282.9085693359375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c046_MobileTile_4_42_02.prefab",
+                    "center": {
+                        "x": 721.0270385742188,
+                        "y": 1.0092307329177857,
+                        "z": 8955.53515625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c047_MobileTile_4_41_02.prefab",
+                    "center": {
+                        "x": 692.3229370117188,
+                        "y": 0.5382773876190186,
+                        "z": 7819.6171875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c048_MobileTile_16_4_02.prefab",
+                    "center": {
+                        "x": 3191.73876953125,
+                        "y": 0.4694101810455322,
+                        "z": -756.3458862304688
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c049_MobileTile_29_16_0.prefab",
+                    "center": {
+                        "x": 6292.6484375,
+                        "y": 0.4307204484939575,
+                        "z": 3382.684326171875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c050_MobileTile_38_27_0.prefab",
+                    "center": {
+                        "x": 7377.89501953125,
+                        "y": 1.4387822151184083,
+                        "z": 4919.0791015625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c051_MobileTile_6_21_02.prefab",
+                    "center": {
+                        "x": 658.0514526367188,
+                        "y": 0.5813270807266235,
+                        "z": 4944.52685546875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c052_MobileTile_11_26_0.prefab",
+                    "center": {
+                        "x": 1887.5838623046875,
+                        "y": 0.3389317989349365,
+                        "z": 4788.189453125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c053_MobileTile_11_28_0.prefab",
+                    "center": {
+                        "x": 2057.364501953125,
+                        "y": 1.0683096647262574,
+                        "z": 6299.23046875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c054_MobileTile_28_4_02.prefab",
+                    "center": {
+                        "x": 6236.37109375,
+                        "y": 0.40404438972473147,
+                        "z": 545.5094604492188
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c055_MobileTile_19_29_0.prefab",
+                    "center": {
+                        "x": 3683.96875,
+                        "y": 1.0406684875488282,
+                        "z": 6420.50439453125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c056_MobileTile_9_36_02.prefab",
+                    "center": {
+                        "x": 2211.02587890625,
+                        "y": 0.38070058822631838,
+                        "z": 7802.94873046875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c057_MobileTile_19_46_0.prefab",
+                    "center": {
+                        "x": 4044.45166015625,
+                        "y": 0.2996392250061035,
+                        "z": 9370.5
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c058_MobileTile_9_45_02.prefab",
+                    "center": {
+                        "x": 2072.265380859375,
+                        "y": 0.3234461545944214,
+                        "z": 8776.458984375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c059_MobileTile_37_47_0.prefab",
+                    "center": {
+                        "x": 7352.00390625,
+                        "y": 0.4472479820251465,
+                        "z": 9374.8115234375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c060_MobileTile_33_37_0.prefab",
+                    "center": {
+                        "x": 6851.83203125,
+                        "y": 0.3453230857849121,
+                        "z": 7629.87255859375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c061_MobileTile_35_37_0.prefab",
+                    "center": {
+                        "x": 7344.078125,
+                        "y": 0.2937403917312622,
+                        "z": 7379.580078125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c062_MobileTile_35_29_0.prefab",
+                    "center": {
+                        "x": 7335.5419921875,
+                        "y": 0.46406006813049319,
+                        "z": 6129.8154296875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c063_MobileTile_2_34_02.prefab",
+                    "center": {
+                        "x": 488.0008239746094,
+                        "y": 0.40418434143066409,
+                        "z": 6651.1396484375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c064_MobileTile_2_18_02.prefab",
+                    "center": {
+                        "x": 544.3680419921875,
+                        "y": 0.8402523994445801,
+                        "z": 3610.622314453125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c065_MobileTile_21_33_0.prefab",
+                    "center": {
+                        "x": 4278.611328125,
+                        "y": 0.28708937764167788,
+                        "z": 6768.0107421875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c066_MobileTile_36_16_0.prefab",
+                    "center": {
+                        "x": 7449.4599609375,
+                        "y": 0.3220338821411133,
+                        "z": 3569.648681640625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c067_MobileTile_34_11_0.prefab",
+                    "center": {
+                        "x": 6307.57421875,
+                        "y": 0.2877694368362427,
+                        "z": -2001.7635498046875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c068_MobileTile_27_45_0.prefab",
+                    "center": {
+                        "x": 5366.013671875,
+                        "y": 0.2759521007537842,
+                        "z": 9397.6962890625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c069_MobileTile_29_48_0.prefab",
+                    "center": {
+                        "x": 5831.501953125,
+                        "y": 0.28931924700737,
+                        "z": 9675.33984375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c070_MobileTile_3_11_02.prefab",
+                    "center": {
+                        "x": 697.3117065429688,
+                        "y": 1.3036830425262452,
+                        "z": -1900.90380859375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c071_MobileTile_15_35_0.prefab",
+                    "center": {
+                        "x": -3302.77197265625,
+                        "y": 0.9424358606338501,
+                        "z": 7405.57421875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c072_MobileTile_3_23_02.prefab",
+                    "center": {
+                        "x": -698.570556640625,
+                        "y": 0.6666957139968872,
+                        "z": 4778.181640625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c073_MobileTile_2_41_02.prefab",
+                    "center": {
+                        "x": -708.3008422851563,
+                        "y": 0.9439568519592285,
+                        "z": 7627.6640625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c074_MobileTile_14_33_0.prefab",
+                    "center": {
+                        "x": -2079.14892578125,
+                        "y": 1.3544371128082276,
+                        "z": 6266.22607421875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c075_MobileTile_18_30_0.prefab",
+                    "center": {
+                        "x": -3200.769287109375,
+                        "y": 0.41503095626831057,
+                        "z": 6430.71484375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c076_MobileTile_12_44_0.prefab",
+                    "center": {
+                        "x": -2028.9984130859375,
+                        "y": 0.4474213123321533,
+                        "z": 8912.3837890625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c077_MobileTile_4_33_02.prefab",
+                    "center": {
+                        "x": -988.6053466796875,
+                        "y": 0.7753387689590454,
+                        "z": 6391.6494140625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c078_MobileTile_19_1_02.prefab",
+                    "center": {
+                        "x": -3673.997802734375,
+                        "y": 0.41672420501708987,
+                        "z": 522.9364013671875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c079_MobileTile_10_7_02.prefab",
+                    "center": {
+                        "x": -1937.1510009765625,
+                        "y": 0.35884663462638857,
+                        "z": 1566.5400390625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c080_MobileTile_19_10_0.prefab",
+                    "center": {
+                        "x": -3697.521240234375,
+                        "y": 0.2703407108783722,
+                        "z": -1903.368896484375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c081_MobileTile_2_5_02_.prefab",
+                    "center": {
+                        "x": -329.1641845703125,
+                        "y": 0.2549999952316284,
+                        "z": -748.1275634765625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z04_roads_center/z04_roads_center_c082_MobileTile_1_9_02_.prefab",
+                    "center": {
+                        "x": -256.8988037109375,
+                        "y": 0.2329999953508377,
+                        "z": -1698.9468994140625
+                    }
+                }
+            ],
+            "title": "Hệ thống đường phố trung tâm",
+            "priority": 3,
+            "boundsCenter": {
+                "x": 1950.5361328125,
+                "y": 8.942102432250977,
+                "z": 3645.74365234375
+            },
+            "boundsSize": {
+                "x": 11721.421875,
+                "y": 101.52641296386719,
+                "z": 12165.998046875
+            },
+            "keepAlwaysLoaded": false,
+            "isDirectLz4": false,
+            "fileBytes": 26119219,
+            "sha256": "f08e0a26eb4380ce88ba786322151886046aa842ffdd9fcbb799554624b4de4f"
+        },
+        {
+            "id": "z05_duong304",
+            "bundleFile": "z05_duong304.bundle",
+            "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c000_D304_01_Roads_Side.prefab",
+            "chunks": [
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c000_D304_01_Roads_Side.prefab",
+                    "center": {
+                        "x": 2150.283203125,
+                        "y": 6.237499713897705,
+                        "z": 1292.0899658203125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c001_MobileTile_4_0_03_.prefab",
+                    "center": {
+                        "x": 976.2182006835938,
+                        "y": 6.259999752044678,
+                        "z": 362.5043640136719
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c002_MobileTile_4_1_04_.prefab",
+                    "center": {
+                        "x": 898.9600830078125,
+                        "y": 11.159891128540039,
+                        "z": 304.7275390625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c003_MobileTile_5_1_04_.prefab",
+                    "center": {
+                        "x": 1099.5892333984375,
+                        "y": 11.281329154968262,
+                        "z": 456.3206481933594
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c004_MobileTile_6_2_04_.prefab",
+                    "center": {
+                        "x": 1084.3431396484375,
+                        "y": 10.883055686950684,
+                        "z": 481.54693603515627
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c005_MobileTile_3_0_04_.prefab",
+                    "center": {
+                        "x": 2011.3555908203125,
+                        "y": 40.021522521972659,
+                        "z": 1191.6046142578125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c006_D304_07_Vehicles_S.prefab",
+                    "center": {
+                        "x": 1083.3641357421875,
+                        "y": 1.784999966621399,
+                        "z": 462.272705078125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c007_MobileTile_15_10_0.prefab",
+                    "center": {
+                        "x": 3112.559814453125,
+                        "y": 10.785415649414063,
+                        "z": 2114.41796875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c008_MobileTile_14_10_0.prefab",
+                    "center": {
+                        "x": 2919.25439453125,
+                        "y": 10.93443775177002,
+                        "z": 2083.088134765625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c009_MobileTile_15_10_0.prefab",
+                    "center": {
+                        "x": 3063.68017578125,
+                        "y": 10.737468719482422,
+                        "z": 2144.90771484375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c010_MobileTile_15_11_0.prefab",
+                    "center": {
+                        "x": 3115.95458984375,
+                        "y": 10.712469100952149,
+                        "z": 2251.646484375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c011_MobileTile_16_11_0.prefab",
+                    "center": {
+                        "x": 3133.2275390625,
+                        "y": 10.487464904785157,
+                        "z": 2124.91943359375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c012_D304_08_Botanical_.prefab",
+                    "center": {
+                        "x": 3145.75244140625,
+                        "y": 7.055881023406982,
+                        "z": 2113.9560546875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c013_D304_07_Vehicles_S.prefab",
+                    "center": {
+                        "x": 3001.79638671875,
+                        "y": 0.9475000500679016,
+                        "z": 2152.83544921875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c014_MobileTile_8_4_03_.prefab",
+                    "center": {
+                        "x": 1696.134521484375,
+                        "y": 6.259999752044678,
+                        "z": 969.7761840820313
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c015_MobileTile_10_6_03.prefab",
+                    "center": {
+                        "x": 1787.2889404296875,
+                        "y": 10.72874927520752,
+                        "z": 1016.8056640625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c016_MobileTile_8_4_04_.prefab",
+                    "center": {
+                        "x": 1701.42333984375,
+                        "y": 10.794822692871094,
+                        "z": 977.3734130859375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c017_MobileTile_9_5_04_.prefab",
+                    "center": {
+                        "x": 1897.1240234375,
+                        "y": 11.104753494262696,
+                        "z": 1114.62646484375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c018_MobileTile_10_6_04.prefab",
+                    "center": {
+                        "x": 2060.880615234375,
+                        "y": 11.079753875732422,
+                        "z": 1298.3934326171875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c019_D304_02_Hero_Shera.prefab",
+                    "center": {
+                        "x": 1485.845458984375,
+                        "y": 59.77625274658203,
+                        "z": 852.541748046875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c020_D304_06_Interior_P.prefab",
+                    "center": {
+                        "x": 1774.9598388671875,
+                        "y": 12.29651927947998,
+                        "z": 1038.462646484375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c021_D304_07_Vehicles_S.prefab",
+                    "center": {
+                        "x": 1791.89599609375,
+                        "y": 1.784999966621399,
+                        "z": 1049.6239013671875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c022_D304_07_Vehicles_S.prefab",
+                    "center": {
+                        "x": 1820.8157958984375,
+                        "y": 1.0099999904632569,
+                        "z": 1105.884765625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c023_MobileTile_13_9_03.prefab",
+                    "center": {
+                        "x": 2629.80322265625,
+                        "y": 6.259999752044678,
+                        "z": 1802.1260986328125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c024_MobileTile_11_7_04.prefab",
+                    "center": {
+                        "x": 2300.8671875,
+                        "y": 11.07388687133789,
+                        "z": 1501.921875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c025_MobileTile_12_7_04.prefab",
+                    "center": {
+                        "x": 2422.328857421875,
+                        "y": 8.908981323242188,
+                        "z": 1579.090576171875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c026_MobileTile_12_8_04.prefab",
+                    "center": {
+                        "x": 2500.25390625,
+                        "y": 10.800591468811036,
+                        "z": 1699.69775390625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c027_MobileTile_13_8_04.prefab",
+                    "center": {
+                        "x": 2490.44091796875,
+                        "y": 10.731783866882325,
+                        "z": 1708.1123046875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c028_MobileTile_11_8_04.prefab",
+                    "center": {
+                        "x": 2279.142578125,
+                        "y": 21.309999465942384,
+                        "z": 1689.285888671875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c029_D304_08_Botanical_.prefab",
+                    "center": {
+                        "x": 2480.41455078125,
+                        "y": 7.1272687911987309,
+                        "z": 1679.30908203125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c030_D304_07_Vehicles_S.prefab",
+                    "center": {
+                        "x": 2662.136474609375,
+                        "y": 0.9475000500679016,
+                        "z": 1850.5716552734375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z05_duong304/z05_duong304_c031_Tree_0375.prefab",
+                    "center": {
+                        "x": 3333.442626953125,
+                        "y": 3.713191270828247,
+                        "z": 670.163818359375
+                    }
+                }
+            ],
+            "title": "Đường 30/4, Sheraton & Vincom XK",
+            "priority": 4,
+            "boundsCenter": {
+                "x": 2218.07275390625,
+                "y": 59.69652557373047,
+                "z": 1292.0899658203125
+            },
+            "boundsSize": {
+                "x": 3177.109375,
+                "y": 199.60696411132813,
+                "z": 2534.461669921875
+            },
+            "keepAlwaysLoaded": false,
+            "isDirectLz4": false,
+            "fileBytes": 32510860,
+            "sha256": "df8c91353090357f83d7fddfdeb2095a37646f2590d89d83c1c7cd9e912bd882"
+        },
+        {
+            "id": "z06_mall_go",
+            "bundleFile": "z06_mall_go.bundle",
+            "prefabAsset": "Assets/StreamingZonePrefabs/z06_mall_go/z06_mall_go_c000_Lt_GOCanTho_L1_Lot.prefab",
+            "chunks": [
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z06_mall_go/z06_mall_go_c000_Lt_GOCanTho_L1_Lot.prefab",
+                    "center": {
+                        "x": 382.6297912597656,
+                        "y": 9.44999885559082,
+                        "z": 2012.488525390625
+                    }
+                }
+            ],
+            "title": "Siêu Thị GO! Cần Thơ & Lotte Cinema",
+            "priority": 4,
+            "boundsCenter": {
+                "x": 382.6297912597656,
+                "y": 9.44999885559082,
+                "z": 2012.488525390625
+            },
+            "boundsSize": {
+                "x": 234.95672607421876,
+                "y": 98.89999389648438,
+                "z": 234.58349609375
+            },
+            "keepAlwaysLoaded": false,
+            "isDirectLz4": false,
+            "fileBytes": 446798,
+            "sha256": "46f5aa1e2cc8ac51e025e22a09f143078622e972ef9db556c0430ae002793fbb"
+        },
+        {
+            "id": "z07_malls_urban",
+            "bundleFile": "z07_malls_urban.bundle",
+            "prefabAsset": "Assets/StreamingZonePrefabs/z07_malls_urban/z07_malls_urban_c000_Lt_SenseCity_Atriu.prefab",
+            "chunks": [
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z07_malls_urban/z07_malls_urban_c000_Lt_SenseCity_Atriu.prefab",
+                    "center": {
+                        "x": 164.56369018554688,
+                        "y": 9.840920448303223,
+                        "z": -394.0645751953125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z07_malls_urban/z07_malls_urban_c001_MobileTile_1_2_05_.prefab",
+                    "center": {
+                        "x": 299.7052001953125,
+                        "y": 9.841840744018555,
+                        "z": -293.0793762207031
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z07_malls_urban/z07_malls_urban_c002_MobileTile_1_1_05_.prefab",
+                    "center": {
+                        "x": 308.5111999511719,
+                        "y": 13.050000190734864,
+                        "z": -219.20010375976563
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z07_malls_urban/z07_malls_urban_c003_Lt_VincomHV_Atrium.prefab",
+                    "center": {
+                        "x": 965.397705078125,
+                        "y": 15.250000953674317,
+                        "z": -1481.077880859375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z07_malls_urban/z07_malls_urban_c004_Lt_LotteMart_Atriu.prefab",
+                    "center": {
+                        "x": 2341.4189453125,
+                        "y": 11.374374389648438,
+                        "z": -1138.403076171875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z07_malls_urban/z07_malls_urban_c005_Lt_MM_MegaMarket_H.prefab",
+                    "center": {
+                        "x": 2981.955078125,
+                        "y": 8.059999465942383,
+                        "z": 1003.927734375
+                    }
+                }
+            ],
+            "title": "Sense City, Vincom HV, Lotte & Mega",
+            "priority": 5,
+            "boundsCenter": {
+                "x": 1592.0322265625,
+                "y": 15.250000953674317,
+                "z": -227.9080810546875
+            },
+            "boundsSize": {
+                "x": 2998.873046875,
+                "y": 110.5,
+                "z": 2682.458251953125
+            },
+            "keepAlwaysLoaded": false,
+            "isDirectLz4": false,
+            "fileBytes": 4933181,
+            "sha256": "010931b2b849d43ea2144a463af9b10c0d56fe4ddef028b9d99bed0fac9f6a51"
+        },
+        {
+            "id": "z08_duong32_ctu",
+            "bundleFile": "z08_duong32_ctu.bundle",
+            "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c000_D32_01_Roads_Sidew.prefab",
+            "chunks": [
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c000_D32_01_Roads_Sidew.prefab",
+                    "center": {
+                        "x": 2941.150634765625,
+                        "y": 8.047035217285157,
+                        "z": 1184.4581298828125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c001_D32_08_Botanical_T.prefab",
+                    "center": {
+                        "x": 1671.9329833984375,
+                        "y": 6.2508015632629398,
+                        "z": -23.813785552978517
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c002_MobileTile_8_0_D32.prefab",
+                    "center": {
+                        "x": 1656.560302734375,
+                        "y": 11.030000686645508,
+                        "z": 173.19143676757813
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c003_MobileTile_9_1_D32.prefab",
+                    "center": {
+                        "x": 1963.8389892578125,
+                        "y": 10.105000495910645,
+                        "z": 505.42645263671877
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c004_MobileTile_10_3_D3.prefab",
+                    "center": {
+                        "x": 2177.92626953125,
+                        "y": 10.105000495910645,
+                        "z": 725.107666015625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c005_MobileTile_11_4_D3.prefab",
+                    "center": {
+                        "x": 2321.56298828125,
+                        "y": 10.105000495910645,
+                        "z": 900.3643188476563
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c006_MobileTile_12_5_D3.prefab",
+                    "center": {
+                        "x": 2478.220458984375,
+                        "y": 9.930000305175782,
+                        "z": 1089.181396484375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c007_MobileTile_13_6_D3.prefab",
+                    "center": {
+                        "x": 2568.477294921875,
+                        "y": 12.085000038146973,
+                        "z": 1199.5556640625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c008_D32_03_Hero_DaiHoc.prefab",
+                    "center": {
+                        "x": 2211.12451171875,
+                        "y": 15.585000038146973,
+                        "z": 334.9570617675781
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c009_D32_08_Botanical_T.prefab",
+                    "center": {
+                        "x": 2251.34814453125,
+                        "y": 6.345170497894287,
+                        "z": 753.5880737304688
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c010_D32_08_Botanical_T.prefab",
+                    "center": {
+                        "x": 2182.648193359375,
+                        "y": 6.758689880371094,
+                        "z": 263.9904479980469
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c011_D32_08_Botanical_T.prefab",
+                    "center": {
+                        "x": 2011.378662109375,
+                        "y": 6.924195766448975,
+                        "z": 259.1768798828125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c012_D32_08_Botanical_T.prefab",
+                    "center": {
+                        "x": 2150.62939453125,
+                        "y": 9.777565002441407,
+                        "z": 699.3193969726563
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c013_D32_08_Botanical_T.prefab",
+                    "center": {
+                        "x": 2097.435546875,
+                        "y": 2.7937874794006349,
+                        "z": 664.6907348632813
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c014_D32_07_Vehicles_An.prefab",
+                    "center": {
+                        "x": 2109.092529296875,
+                        "y": 1.8049999475479127,
+                        "z": 669.124267578125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c015_D32_07_Vehicles_An.prefab",
+                    "center": {
+                        "x": 2462.2958984375,
+                        "y": 1.8049999475479127,
+                        "z": 1069.262939453125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c016_D32_07_Vehicles_An.prefab",
+                    "center": {
+                        "x": 2163.236328125,
+                        "y": 1.0766665935516358,
+                        "z": 708.4182739257813
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c017_MobileTile_14_8_D3.prefab",
+                    "center": {
+                        "x": 2996.142333984375,
+                        "y": 11.730000495910645,
+                        "z": 1699.3116455078125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c018_MobileTile_14_7_D3.prefab",
+                    "center": {
+                        "x": 2871.2021484375,
+                        "y": 11.430000305175782,
+                        "z": 1513.62744140625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c019_MobileTile_15_9_D3.prefab",
+                    "center": {
+                        "x": 3184.54443359375,
+                        "y": 9.6850004196167,
+                        "z": 1901.1890869140625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c020_MobileTile_16_10_D.prefab",
+                    "center": {
+                        "x": 3611.8583984375,
+                        "y": 10.105000495910645,
+                        "z": 2192.42578125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c021_MobileTile_20_12_D.prefab",
+                    "center": {
+                        "x": 3707.6630859375,
+                        "y": 10.105000495910645,
+                        "z": 2257.064453125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c022_D32_05_Commercial_.prefab",
+                    "center": {
+                        "x": 2482.10546875,
+                        "y": 8.739999771118164,
+                        "z": 1134.5777587890625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c023_D32_08_Botanical_T.prefab",
+                    "center": {
+                        "x": 3453.5615234375,
+                        "y": 7.833522319793701,
+                        "z": 1970.189208984375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c024_D32_07_Vehicles_An.prefab",
+                    "center": {
+                        "x": 3012.351318359375,
+                        "y": 1.8049999475479127,
+                        "z": 1716.1700439453125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c025_D32_07_Vehicles_An.prefab",
+                    "center": {
+                        "x": 3434.1484375,
+                        "y": 2.2316184043884279,
+                        "z": 2057.479736328125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c026_D32_07_Vehicles_An.prefab",
+                    "center": {
+                        "x": 3485.76318359375,
+                        "y": 3.5183472633361818,
+                        "z": 2009.583740234375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c027_D32_07_Vehicles_An.prefab",
+                    "center": {
+                        "x": 3437.29638671875,
+                        "y": 1.2366666793823243,
+                        "z": 1948.30419921875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c028_MobileTile_13_7_D3.prefab",
+                    "center": {
+                        "x": 2752.6845703125,
+                        "y": 11.337471961975098,
+                        "z": 1454.755126953125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c029_D32_02_Rivers_HoBu.prefab",
+                    "center": {
+                        "x": 5191.9052734375,
+                        "y": 5.481299877166748,
+                        "z": 3730.783203125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c030_D32_08_Botanical_T.prefab",
+                    "center": {
+                        "x": 3477.92333984375,
+                        "y": 4.87440824508667,
+                        "z": 205.12188720703126
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c031_Tree_0387.prefab",
+                    "center": {
+                        "x": 4192.2861328125,
+                        "y": 2.3423447608947756,
+                        "z": -15.181867599487305
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z08_duong32_ctu/z08_duong32_ctu_c032_Tree_0388.prefab",
+                    "center": {
+                        "x": 4298.431640625,
+                        "y": 2.6170690059661867,
+                        "z": -105.6410903930664
+                    }
+                }
+            ],
+            "title": "Đường 3/2, ĐH Cần Thơ & Hẻm 51",
+            "priority": 6,
+            "boundsCenter": {
+                "x": 5191.9052734375,
+                "y": 15.170001029968262,
+                "z": 3730.783203125
+            },
+            "boundsSize": {
+                "x": 11392.330078125,
+                "y": 111.86000061035156,
+                "z": 8956.3662109375
+            },
+            "keepAlwaysLoaded": false,
+            "isDirectLz4": false,
+            "fileBytes": 23987326,
+            "sha256": "89c449b3cc09aab34384fea6aa422c0874256f9ea9c281740c67f5cf9f34f406"
+        },
+        {
+            "id": "z09_duong32_alleys",
+            "bundleFile": "z09_duong32_alleys.bundle",
+            "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c000_MobileTile_17_12_0.prefab",
+            "chunks": [
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c000_MobileTile_17_12_0.prefab",
+                    "center": {
+                        "x": 3473.821044921875,
+                        "y": 7.699999809265137,
+                        "z": 2451.556640625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c001_MobileTile_16_12_0.prefab",
+                    "center": {
+                        "x": 3301.16455078125,
+                        "y": 7.699999809265137,
+                        "z": 2497.1669921875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c002_MobileTile_20_11_0.prefab",
+                    "center": {
+                        "x": 4096.56103515625,
+                        "y": 7.6999993324279789,
+                        "z": 2209.793212890625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c003_MobileTile_18_11_0.prefab",
+                    "center": {
+                        "x": 3700.466796875,
+                        "y": 7.699999809265137,
+                        "z": 2299.135498046875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c004_MobileTile_18_12_0.prefab",
+                    "center": {
+                        "x": 3705.32275390625,
+                        "y": 7.6999993324279789,
+                        "z": 2133.837158203125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c005_MobileTile_18_9_03.prefab",
+                    "center": {
+                        "x": 3701.16259765625,
+                        "y": 7.699999809265137,
+                        "z": 1918.505126953125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c006_MobileTile_14_7_03.prefab",
+                    "center": {
+                        "x": 2899.923583984375,
+                        "y": 7.699999809265137,
+                        "z": 1501.3193359375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c007_MobileTile_15_7_03.prefab",
+                    "center": {
+                        "x": 3596.540771484375,
+                        "y": 7.6999993324279789,
+                        "z": 1997.9388427734375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c008_MobileTile_19_12_0.prefab",
+                    "center": {
+                        "x": 3397.61865234375,
+                        "y": 7.6999993324279789,
+                        "z": 2197.380859375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c009_MobileTile_14_8_03.prefab",
+                    "center": {
+                        "x": 3200.8271484375,
+                        "y": 7.6999993324279789,
+                        "z": 1798.2418212890625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c010_MobileTile_16_7_03.prefab",
+                    "center": {
+                        "x": 3499.317138671875,
+                        "y": 7.6999993324279789,
+                        "z": 1964.566650390625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c011_MobileTile_19_9_03.prefab",
+                    "center": {
+                        "x": 3886.59716796875,
+                        "y": 7.699999809265137,
+                        "z": 1934.903564453125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c012_MobileTile_14_11_0.prefab",
+                    "center": {
+                        "x": 2901.71923828125,
+                        "y": 7.699999809265137,
+                        "z": 2302.52099609375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c013_MobileTile_16_11_0.prefab",
+                    "center": {
+                        "x": 3299.0146484375,
+                        "y": 7.699999809265137,
+                        "z": 2305.24951171875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c014_MobileTile_14_10_0.prefab",
+                    "center": {
+                        "x": 2896.827880859375,
+                        "y": 7.699999809265137,
+                        "z": 2101.8583984375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c015_MobileTile_15_11_0.prefab",
+                    "center": {
+                        "x": 3099.845703125,
+                        "y": 7.6999993324279789,
+                        "z": 2400.673583984375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c016_MobileTile_17_11_0.prefab",
+                    "center": {
+                        "x": 3403.654296875,
+                        "y": 7.6999993324279789,
+                        "z": 2424.07763671875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c017_MobileTile_18_13_0.prefab",
+                    "center": {
+                        "x": 3805.806640625,
+                        "y": 7.6999993324279789,
+                        "z": 2097.51318359375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c018_MobileTile_19_8_03.prefab",
+                    "center": {
+                        "x": 3897.796142578125,
+                        "y": 6.263000011444092,
+                        "z": 1577.045654296875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c019_MobileTile_18_7_03.prefab",
+                    "center": {
+                        "x": 3399.9716796875,
+                        "y": 7.6999993324279789,
+                        "z": 2019.2904052734375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c020_MobileTile_14_1_03.prefab",
+                    "center": {
+                        "x": 2901.45703125,
+                        "y": 7.6999993324279789,
+                        "z": 402.4223937988281
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c021_MobileTile_15_2_03.prefab",
+                    "center": {
+                        "x": 3100.41455078125,
+                        "y": 6.974999904632568,
+                        "z": 480.84393310546877
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c022_MobileTile_14_0_03.prefab",
+                    "center": {
+                        "x": 2898.720703125,
+                        "y": 7.699999809265137,
+                        "z": 109.19619750976563
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c023_MobileTile_17_6_03.prefab",
+                    "center": {
+                        "x": 3525.09912109375,
+                        "y": 6.263000011444092,
+                        "z": 1299.3697509765625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c024_MobileTile_18_6_03.prefab",
+                    "center": {
+                        "x": 3699.88232421875,
+                        "y": 6.263000011444092,
+                        "z": 1300.658447265625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c025_MobileTile_15_5_03.prefab",
+                    "center": {
+                        "x": 3101.00048828125,
+                        "y": 6.263000011444092,
+                        "z": 1116.0272216796875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c026_MobileTile_15_6_03.prefab",
+                    "center": {
+                        "x": 3093.880859375,
+                        "y": 7.699999809265137,
+                        "z": 1298.821044921875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c027_MobileTile_14_5_03.prefab",
+                    "center": {
+                        "x": 3099.6767578125,
+                        "y": 7.6999993324279789,
+                        "z": 1038.8101806640625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c028_MobileTile_16_1_03.prefab",
+                    "center": {
+                        "x": 3299.889892578125,
+                        "y": 6.263000011444092,
+                        "z": 344.42974853515627
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c029_MobileTile_16_2_03.prefab",
+                    "center": {
+                        "x": 3185.83740234375,
+                        "y": 7.6999993324279789,
+                        "z": 360.2147216796875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c030_MobileTile_14_6_03.prefab",
+                    "center": {
+                        "x": 2895.84326171875,
+                        "y": 7.699999809265137,
+                        "z": 1301.416015625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c031_MobileTile_15_3_03.prefab",
+                    "center": {
+                        "x": 3135.47119140625,
+                        "y": 6.263000011444092,
+                        "z": 892.665283203125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c032_MobileTile_17_5_03.prefab",
+                    "center": {
+                        "x": 3532.7080078125,
+                        "y": 6.263000011444092,
+                        "z": 722.6585083007813
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c033_MobileTile_15_0_03.prefab",
+                    "center": {
+                        "x": 3237.65185546875,
+                        "y": 7.6999993324279789,
+                        "z": 624.6254272460938
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c034_MobileTile_10_4_03.prefab",
+                    "center": {
+                        "x": 2124.525146484375,
+                        "y": 7.699999809265137,
+                        "z": 900.02734375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c035_MobileTile_10_3_03.prefab",
+                    "center": {
+                        "x": 2108.980224609375,
+                        "y": 6.550000190734863,
+                        "z": 698.8051147460938
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c036_MobileTile_11_4_03.prefab",
+                    "center": {
+                        "x": 2278.978515625,
+                        "y": 7.699999809265137,
+                        "z": 902.591064453125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c037_MobileTile_11_5_03.prefab",
+                    "center": {
+                        "x": 2298.875,
+                        "y": 6.550000190734863,
+                        "z": 1103.405029296875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c038_MobileTile_10_5_03.prefab",
+                    "center": {
+                        "x": 2101.1064453125,
+                        "y": 7.699999809265137,
+                        "z": 1099.7847900390625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c039_MobileTile_12_3_03.prefab",
+                    "center": {
+                        "x": 2203.50146484375,
+                        "y": 7.6999993324279789,
+                        "z": 600.298095703125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c040_MobileTile_8_2_03_.prefab",
+                    "center": {
+                        "x": 1699.0185546875,
+                        "y": 7.699999809265137,
+                        "z": 498.0227966308594
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c041_MobileTile_11_6_03.prefab",
+                    "center": {
+                        "x": 2501.274169921875,
+                        "y": 7.6999993324279789,
+                        "z": 1196.0577392578125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c042_MobileTile_11_3_03.prefab",
+                    "center": {
+                        "x": 2502.239501953125,
+                        "y": 7.6999993324279789,
+                        "z": 811.3768310546875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c043_MobileTile_13_5_03.prefab",
+                    "center": {
+                        "x": 2102.47705078125,
+                        "y": 7.6999993324279789,
+                        "z": 799.6876220703125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c044_MobileTile_12_4_03.prefab",
+                    "center": {
+                        "x": 2204.97607421875,
+                        "y": 7.6999993324279789,
+                        "z": 527.7166748046875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c045_MobileTile_9_4_03_.prefab",
+                    "center": {
+                        "x": 1892.8140869140625,
+                        "y": 7.699999809265137,
+                        "z": 905.0330810546875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c046_MobileTile_8_5_03_.prefab",
+                    "center": {
+                        "x": 1745.95556640625,
+                        "y": 6.263000011444092,
+                        "z": 1173.9910888671875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c047_MobileTile_9_6_03_.prefab",
+                    "center": {
+                        "x": 1899.74267578125,
+                        "y": 7.6999993324279789,
+                        "z": 1150.394287109375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c048_MobileTile_8_3_03_.prefab",
+                    "center": {
+                        "x": 1702.95654296875,
+                        "y": 7.699999809265137,
+                        "z": 673.7284545898438
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c049_MobileTile_7_3_03_.prefab",
+                    "center": {
+                        "x": 2099.583984375,
+                        "y": 7.6999993324279789,
+                        "z": 691.4893188476563
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c050_MobileTile_13_7_03.prefab",
+                    "center": {
+                        "x": 2601.0693359375,
+                        "y": 7.6999993324279789,
+                        "z": 1511.9595947265625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c051_MobileTile_12_8_03.prefab",
+                    "center": {
+                        "x": 2501.65966796875,
+                        "y": 7.699999809265137,
+                        "z": 1702.3369140625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c052_MobileTile_13_8_03.prefab",
+                    "center": {
+                        "x": 2701.9150390625,
+                        "y": 7.6999993324279789,
+                        "z": 2155.266357421875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c053_MobileTile_13_12_0.prefab",
+                    "center": {
+                        "x": 2705.662353515625,
+                        "y": 6.263000011444092,
+                        "z": 2506.21337890625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c054_MobileTile_13_10_0.prefab",
+                    "center": {
+                        "x": 2700.556640625,
+                        "y": 6.550000190734863,
+                        "z": 2112.59619140625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c055_MobileTile_13_11_0.prefab",
+                    "center": {
+                        "x": 2699.843505859375,
+                        "y": 6.263000011444092,
+                        "z": 2279.46728515625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c056_MobileTile_12_11_0.prefab",
+                    "center": {
+                        "x": 2300.16650390625,
+                        "y": 6.263000011444092,
+                        "z": 1917.4364013671875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c057_MobileTile_9_7_03_.prefab",
+                    "center": {
+                        "x": 2386.59814453125,
+                        "y": 7.6999993324279789,
+                        "z": 1818.27001953125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c058_MobileTile_21_13_0.prefab",
+                    "center": {
+                        "x": 4387.53369140625,
+                        "y": 7.6999993324279789,
+                        "z": 2571.51806640625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c059_MobileTile_21_9_03.prefab",
+                    "center": {
+                        "x": 4328.0087890625,
+                        "y": 7.6999993324279789,
+                        "z": 2249.27294921875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c060_MobileTile_4_0_03_.prefab",
+                    "center": {
+                        "x": 1098.3067626953125,
+                        "y": 7.6999993324279789,
+                        "z": 193.2495574951172
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c061_MobileTile_8_1_03_.prefab",
+                    "center": {
+                        "x": 1709.443115234375,
+                        "y": 7.6999993324279789,
+                        "z": -126.84797668457031
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c062_MobileTile_9_2_03_.prefab",
+                    "center": {
+                        "x": 1848.5343017578125,
+                        "y": 6.263000011444092,
+                        "z": -301.40155029296877
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c063_MobileTile_8_2_03_.prefab",
+                    "center": {
+                        "x": 1697.77392578125,
+                        "y": 7.6999993324279789,
+                        "z": -399.01080322265627
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c064_MobileTile_9_3_03_.prefab",
+                    "center": {
+                        "x": 1661.9749755859375,
+                        "y": 7.6999993324279789,
+                        "z": -314.5172424316406
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z09_duong32_alleys/z09_duong32_alleys_c065_MobileTile_6_2_03_.prefab",
+                    "center": {
+                        "x": 1093.3486328125,
+                        "y": 7.6999993324279789,
+                        "z": -148.7882537841797
+                    }
+                }
+            ],
+            "title": "Khu dân cư & Hẻm nhánh Đường 3/2",
+            "priority": 8,
+            "boundsCenter": {
+                "x": 2652.6787109375,
+                "y": 7.6999993324279789,
+                "z": 1096.9122314453125
+            },
+            "boundsSize": {
+                "x": 3790.6259765625,
+                "y": 95.0199966430664,
+                "z": 3462.297607421875
+            },
+            "keepAlwaysLoaded": false,
+            "isDirectLz4": false,
+            "fileBytes": 103480394,
+            "sha256": "8d4f6d5f858e55ab48979914bf5c795d69c74f917cd96faf99685598b9068dfd"
+        },
+        {
+            "id": "z10_nvc_mauthan",
+            "bundleFile": "z10_nvc_mauthan.bundle",
+            "prefabAsset": "Assets/StreamingZonePrefabs/z10_nvc_mauthan/z10_nvc_mauthan_c000_Real_RachNgong_Can.prefab",
+            "chunks": [
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z10_nvc_mauthan/z10_nvc_mauthan_c000_Real_RachNgong_Can.prefab",
+                    "center": {
+                        "x": 1281.626953125,
+                        "y": 8.585000038146973,
+                        "z": -918.4209594726563
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z10_nvc_mauthan/z10_nvc_mauthan_c001_Real_Cau_RachNgong.prefab",
+                    "center": {
+                        "x": 2307.81298828125,
+                        "y": 7.009999752044678,
+                        "z": -1105.55859375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z10_nvc_mauthan/z10_nvc_mauthan_c002_MobileTile_9_4_03_.prefab",
+                    "center": {
+                        "x": 1984.91650390625,
+                        "y": 8.260000228881836,
+                        "z": -702.0682373046875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z10_nvc_mauthan/z10_nvc_mauthan_c003_MobileTile_12_4_03.prefab",
+                    "center": {
+                        "x": 2299.41845703125,
+                        "y": 8.260000228881836,
+                        "z": -943.255126953125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z10_nvc_mauthan/z10_nvc_mauthan_c004_MobileTile_9_5_03_.prefab",
+                    "center": {
+                        "x": 2265.022705078125,
+                        "y": 8.014999389648438,
+                        "z": -942.4656982421875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z10_nvc_mauthan/z10_nvc_mauthan_c005_MobileTile_12_6_NV.prefab",
+                    "center": {
+                        "x": 2342.49853515625,
+                        "y": 8.855000495910645,
+                        "z": -1039.217529296875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z10_nvc_mauthan/z10_nvc_mauthan_c006_MobileTile_10_5_NV.prefab",
+                    "center": {
+                        "x": 2000.87939453125,
+                        "y": 8.854999542236329,
+                        "z": -727.7150268554688
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z10_nvc_mauthan/z10_nvc_mauthan_c007_MobileTile_8_3_NVC.prefab",
+                    "center": {
+                        "x": 2180.75244140625,
+                        "y": 8.855000495910645,
+                        "z": -940.6288452148438
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z10_nvc_mauthan/z10_nvc_mauthan_c008_MobileTile_13_6_NV.prefab",
+                    "center": {
+                        "x": 2697.63232421875,
+                        "y": 8.855000495910645,
+                        "z": -1098.23388671875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z10_nvc_mauthan/z10_nvc_mauthan_c009_MobileTile_12_6_NV.prefab",
+                    "center": {
+                        "x": 2585.47265625,
+                        "y": 8.855000495910645,
+                        "z": -1135.896484375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z10_nvc_mauthan/z10_nvc_mauthan_c010_MobileTile_13_7_NV.prefab",
+                    "center": {
+                        "x": 2691.658447265625,
+                        "y": 8.855000495910645,
+                        "z": -1336.4249267578125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z10_nvc_mauthan/z10_nvc_mauthan_c011_NVC_MauThan_Shops_.prefab",
+                    "center": {
+                        "x": 2315.10205078125,
+                        "y": 8.162650108337403,
+                        "z": -995.5115356445313
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z10_nvc_mauthan/z10_nvc_mauthan_c012_Real_Roads_MauThan.prefab",
+                    "center": {
+                        "x": 2564.076171875,
+                        "y": 8.260000228881836,
+                        "z": -933.863525390625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z10_nvc_mauthan/z10_nvc_mauthan_c013_MobileTile_11_8_NV.prefab",
+                    "center": {
+                        "x": 2265.341796875,
+                        "y": 8.855000495910645,
+                        "z": -1536.8946533203125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z10_nvc_mauthan/z10_nvc_mauthan_c014_MobileTile_13_8_NV.prefab",
+                    "center": {
+                        "x": 2446.05859375,
+                        "y": 15.164999008178711,
+                        "z": -1523.06787109375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z10_nvc_mauthan/z10_nvc_mauthan_c015_MobileTile_14_9_03.prefab",
+                    "center": {
+                        "x": 2894.267578125,
+                        "y": 8.260000228881836,
+                        "z": -1564.478271484375
+                    }
+                }
+            ],
+            "title": "Nguyễn Văn Cừ, Mậu Thân & ĐH KT-CN",
+            "priority": 6,
+            "boundsCenter": {
+                "x": 1773.15234375,
+                "y": 13.914999008178711,
+                "z": -933.863525390625
+            },
+            "boundsSize": {
+                "x": 4463.947265625,
+                "y": 112.62999725341797,
+                "z": 2532.8623046875
+            },
+            "keepAlwaysLoaded": false,
+            "isDirectLz4": false,
+            "fileBytes": 13099380,
+            "sha256": "27970091ccc86d3473483760909ec69397fae3c9971221d947f894ebcae13a97"
+        },
+        {
+            "id": "z11_cairang",
+            "bundleFile": "z11_cairang.bundle",
+            "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c000_MobileTile_3_10_02.prefab",
+            "chunks": [
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c000_MobileTile_3_10_02.prefab",
+                    "center": {
+                        "x": 698.2572631835938,
+                        "y": 2.7740001678466799,
+                        "z": 2139.62255859375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c001_MobileTile_2_9_05_.prefab",
+                    "center": {
+                        "x": 522.6799926757813,
+                        "y": 9.800339698791504,
+                        "z": 1904.565185546875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c002_MobileTile_1_9_05_.prefab",
+                    "center": {
+                        "x": 399.2911682128906,
+                        "y": 9.846205711364746,
+                        "z": 1912.493896484375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c003_Tree_0037.prefab",
+                    "center": {
+                        "x": 702.3829956054688,
+                        "y": 3.700000047683716,
+                        "z": 2060.827880859375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c004_MobileTile_8_5_02_.prefab",
+                    "center": {
+                        "x": 2201.258544921875,
+                        "y": 0.2149999886751175,
+                        "z": 702.0234375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c005_MobileTile_1_10_02.prefab",
+                    "center": {
+                        "x": -700.465087890625,
+                        "y": 3.6165411472320558,
+                        "z": 2107.67431640625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c006_MobileTile_9_4_02_.prefab",
+                    "center": {
+                        "x": 3021.483642578125,
+                        "y": 2.180000066757202,
+                        "z": 802.9515380859375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c007_MobileTile_7_12_02.prefab",
+                    "center": {
+                        "x": 2102.243896484375,
+                        "y": 0.2149999886751175,
+                        "z": -1887.8516845703125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c008_MobileTile_7_13_02.prefab",
+                    "center": {
+                        "x": 2098.9765625,
+                        "y": 4.784000873565674,
+                        "z": 2099.031005859375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c009_MobileTile_7_14_02.prefab",
+                    "center": {
+                        "x": 2101.14990234375,
+                        "y": 17.114999771118165,
+                        "z": 3499.490234375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c010_MobileTile_12_17_0.prefab",
+                    "center": {
+                        "x": 2136.2978515625,
+                        "y": 8.204739570617676,
+                        "z": 3294.8017578125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c011_MobileTile_9_11_02.prefab",
+                    "center": {
+                        "x": -1847.181640625,
+                        "y": 0.26999998092651369,
+                        "z": 2344.0712890625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c012_MobileTile_0_11_02.prefab",
+                    "center": {
+                        "x": 699.3362426757813,
+                        "y": 3.700000047683716,
+                        "z": -1845.921630859375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c013_MobileTile_5_14_02.prefab",
+                    "center": {
+                        "x": -630.398681640625,
+                        "y": 0.2849999964237213,
+                        "z": 2904.5341796875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c014_MobileTile_16_3_02.prefab",
+                    "center": {
+                        "x": 3499.454345703125,
+                        "y": 0.2329999953508377,
+                        "z": -699.9263305664063
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c015_MobileTile_14_9_02.prefab",
+                    "center": {
+                        "x": 2431.707763671875,
+                        "y": 8.499999046325684,
+                        "z": 2845.137939453125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c016_MobileTile_19_5_02.prefab",
+                    "center": {
+                        "x": 3499.5712890625,
+                        "y": 0.2149999886751175,
+                        "z": 699.8211669921875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c017_MobileTile_32_50_0.prefab",
+                    "center": {
+                        "x": 6361.294921875,
+                        "y": 3.350141763687134,
+                        "z": 9993.2060546875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c018_MobileTile_32_48_0.prefab",
+                    "center": {
+                        "x": 6302.27197265625,
+                        "y": 10.676959991455079,
+                        "z": 9067.2119140625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c019_MobileTile_29_41_0.prefab",
+                    "center": {
+                        "x": 6298.3798828125,
+                        "y": 3.5615410804748537,
+                        "z": 7702.8203125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c020_MobileTile_27_35_0.prefab",
+                    "center": {
+                        "x": 4902.3544921875,
+                        "y": 2.9621429443359377,
+                        "z": 7699.5556640625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c021_MobileTile_21_3_02.prefab",
+                    "center": {
+                        "x": 4860.837890625,
+                        "y": 7.519999980926514,
+                        "z": 701.0198364257813
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c022_MobileTile_22_3_05.prefab",
+                    "center": {
+                        "x": 4524.93212890625,
+                        "y": 8.70335865020752,
+                        "z": 732.8234252929688
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c023_MobileTile_23_4_05.prefab",
+                    "center": {
+                        "x": 4698.2978515625,
+                        "y": 8.622772216796875,
+                        "z": 901.4935302734375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c024_MobileTile_24_4_05.prefab",
+                    "center": {
+                        "x": 4717.814453125,
+                        "y": 8.702119827270508,
+                        "z": 906.6817626953125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c025_MobileTile_24_5_05.prefab",
+                    "center": {
+                        "x": 4901.87060546875,
+                        "y": 8.263945579528809,
+                        "z": 1107.64208984375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c026_MobileTile_25_5_05.prefab",
+                    "center": {
+                        "x": 5141.279296875,
+                        "y": 8.565794944763184,
+                        "z": 1228.657470703125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c027_NVC_ND_Walkable_Fl.prefab",
+                    "center": {
+                        "x": 6063.8447265625,
+                        "y": 0.2749999761581421,
+                        "z": 2053.41796875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c028_MobileTile_22_26_0.prefab",
+                    "center": {
+                        "x": 4900.82275390625,
+                        "y": 4.190000057220459,
+                        "z": 4901.33203125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c029_MobileTile_38_18_0.prefab",
+                    "center": {
+                        "x": 4932.998046875,
+                        "y": 25.850000381469728,
+                        "z": 3393.036376953125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c030_MobileTile_36_15_0.prefab",
+                    "center": {
+                        "x": 7297.79150390625,
+                        "y": 7.573101043701172,
+                        "z": 3117.60546875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c031_MobileTile_37_16_0.prefab",
+                    "center": {
+                        "x": 7503.2646484375,
+                        "y": 8.643275260925293,
+                        "z": 3297.572265625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c032_MobileTile_37_15_0.prefab",
+                    "center": {
+                        "x": 7523.625,
+                        "y": 9.014999389648438,
+                        "z": 3295.2578125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c033_MobileTile_34_14_0.prefab",
+                    "center": {
+                        "x": 6300.86181640625,
+                        "y": 8.403682708740235,
+                        "z": 3477.04052734375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c034_MobileTile_33_13_0.prefab",
+                    "center": {
+                        "x": 6300.44921875,
+                        "y": 10.954999923706055,
+                        "z": 2209.5830078125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c035_MobileTile_28_9_05.prefab",
+                    "center": {
+                        "x": 5708.5859375,
+                        "y": 11.902499198913575,
+                        "z": 1886.9281005859375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c036_MobileTile_29_10_0.prefab",
+                    "center": {
+                        "x": 5850.9482421875,
+                        "y": 8.625617980957032,
+                        "z": 1976.6885986328125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c037_NVC_ND_Seg04_CauRa.prefab",
+                    "center": {
+                        "x": 6267.2978515625,
+                        "y": 17.44999885559082,
+                        "z": 2317.90966796875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c038_MobileTile_33_13_0.prefab",
+                    "center": {
+                        "x": 6700.404296875,
+                        "y": 10.8149995803833,
+                        "z": 2702.19677734375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c039_MobileTile_32_12_0.prefab",
+                    "center": {
+                        "x": 6650.51171875,
+                        "y": 8.688922882080079,
+                        "z": 2656.5947265625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c040_MobileTile_15_9_02.prefab",
+                    "center": {
+                        "x": 3497.7431640625,
+                        "y": 0.19499999284744264,
+                        "z": -1874.9747314453125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c041_MobileTile_15_19_0.prefab",
+                    "center": {
+                        "x": 3499.673828125,
+                        "y": 0.2149999886751175,
+                        "z": 3501.263427734375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c042_MobileTile_20_17_0.prefab",
+                    "center": {
+                        "x": 3814.07666015625,
+                        "y": 9.5600004196167,
+                        "z": 3638.189453125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c043_MobileTile_20_16_0.prefab",
+                    "center": {
+                        "x": 4121.6533203125,
+                        "y": 8.192570686340332,
+                        "z": 3323.32373046875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c044_MobileTile_20_18_0.prefab",
+                    "center": {
+                        "x": 4347.220703125,
+                        "y": 24.274999618530275,
+                        "z": 5630.0849609375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c045_MobileTile_18_21_0.prefab",
+                    "center": {
+                        "x": 3500.97900390625,
+                        "y": 3.1170427799224855,
+                        "z": 4902.83056640625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c046_MobileTile_23_28_0.prefab",
+                    "center": {
+                        "x": 4900.23291015625,
+                        "y": 3.580965995788574,
+                        "z": 6298.38623046875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c047_MobileTile_21_18_0.prefab",
+                    "center": {
+                        "x": 4901.853515625,
+                        "y": 3.8540000915527345,
+                        "z": 3499.122802734375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c048_MobileTile_23_15_0.prefab",
+                    "center": {
+                        "x": 4535.8046875,
+                        "y": 7.226744651794434,
+                        "z": 3597.733642578125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c049_MobileTile_27_8_02.prefab",
+                    "center": {
+                        "x": 4899.943359375,
+                        "y": 6.594317436218262,
+                        "z": 2101.32080078125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c050_MobileTile_27_8_05.prefab",
+                    "center": {
+                        "x": 5349.0595703125,
+                        "y": 14.0,
+                        "z": 1543.1220703125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c051_MobileTile_27_7_05.prefab",
+                    "center": {
+                        "x": 5346.69580078125,
+                        "y": 7.3445563316345219,
+                        "z": 1544.71923828125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c052_MobileTile_38_5_02.prefab",
+                    "center": {
+                        "x": 7393.9296875,
+                        "y": 0.24799999594688416,
+                        "z": 878.7206420898438
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c053_MobileTile_25_8_02.prefab",
+                    "center": {
+                        "x": 4758.8154296875,
+                        "y": 0.2329999953508377,
+                        "z": -1895.8055419921875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c054_MobileTile_1_11_02.prefab",
+                    "center": {
+                        "x": -100.09465026855469,
+                        "y": 0.2329999953508377,
+                        "z": -2100.232421875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c055_MobileTile_0_14_02.prefab",
+                    "center": {
+                        "x": 699.8833618164063,
+                        "y": 0.2329999953508377,
+                        "z": 3498.491455078125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c056_MobileTile_13_8_02.prefab",
+                    "center": {
+                        "x": -2221.30615234375,
+                        "y": 0.24799999594688416,
+                        "z": -1893.6226806640625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c057_MobileTile_11_15_0.prefab",
+                    "center": {
+                        "x": -2050.490478515625,
+                        "y": 0.24799999594688416,
+                        "z": 2974.18359375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c058_MobileTile_15_4_02.prefab",
+                    "center": {
+                        "x": -2874.042724609375,
+                        "y": 0.24799999594688416,
+                        "z": -938.3069458007813
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c059_MobileTile_14_6_02.prefab",
+                    "center": {
+                        "x": -2670.71630859375,
+                        "y": 0.24799999594688416,
+                        "z": -1257.014404296875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c060_MobileTile_26_5_02.prefab",
+                    "center": {
+                        "x": 4900.078125,
+                        "y": 0.23999999463558198,
+                        "z": -700.3932495117188
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c061_MobileTile_28_6_02.prefab",
+                    "center": {
+                        "x": 6300.2197265625,
+                        "y": 0.24799999594688416,
+                        "z": -696.313720703125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c062_MobileTile_30_8_02.prefab",
+                    "center": {
+                        "x": 6525.75244140625,
+                        "y": 0.24799999594688416,
+                        "z": -1894.7481689453125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c063_MobileTile_35_10_0.prefab",
+                    "center": {
+                        "x": 7396.48779296875,
+                        "y": 0.24799999594688416,
+                        "z": -1847.560791015625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c064_MobileTile_37_7_02.prefab",
+                    "center": {
+                        "x": 7215.40576171875,
+                        "y": 0.24799999594688416,
+                        "z": -929.4344482421875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c065_MobileTile_34_0_02.prefab",
+                    "center": {
+                        "x": 6701.85107421875,
+                        "y": 0.24799999594688416,
+                        "z": 178.8225555419922
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c066_MobileTile_16_40_0.prefab",
+                    "center": {
+                        "x": 3515.80078125,
+                        "y": 0.24799999594688416,
+                        "z": 7700.7099609375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c067_MobileTile_13_42_0.prefab",
+                    "center": {
+                        "x": 2097.84375,
+                        "y": 0.24799999594688416,
+                        "z": 9113.896484375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c068_MobileTile_14_42_0.prefab",
+                    "center": {
+                        "x": 2995.5,
+                        "y": 0.24799999594688416,
+                        "z": 8467.4365234375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c069_MobileTile_19_28_0.prefab",
+                    "center": {
+                        "x": 3947.890625,
+                        "y": 0.2329999953508377,
+                        "z": 6299.0009765625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c070_MobileTile_6_43_02.prefab",
+                    "center": {
+                        "x": 1138.1455078125,
+                        "y": 0.24799999594688416,
+                        "z": 8590.912109375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c071_MobileTile_29_31_0.prefab",
+                    "center": {
+                        "x": 6300.7802734375,
+                        "y": 0.19300000369548798,
+                        "z": 6298.64599609375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c072_MobileTile_28_24_0.prefab",
+                    "center": {
+                        "x": 6299.99755859375,
+                        "y": 0.20499999821186067,
+                        "z": 4941.83935546875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c073_MobileTile_4_41_02.prefab",
+                    "center": {
+                        "x": 424.44500732421877,
+                        "y": 0.24799999594688416,
+                        "z": 8303.9716796875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c074_MobileTile_1_41_02.prefab",
+                    "center": {
+                        "x": -127.88151550292969,
+                        "y": 0.24799999594688416,
+                        "z": 8232.302734375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c075_MobileTile_1_26_02.prefab",
+                    "center": {
+                        "x": -31.792171478271486,
+                        "y": 0.24799999594688416,
+                        "z": 5395.0302734375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c076_MobileTile_0_27_02.prefab",
+                    "center": {
+                        "x": 699.4588623046875,
+                        "y": 0.2329999953508377,
+                        "z": 4899.8701171875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c077_MobileTile_13_26_0.prefab",
+                    "center": {
+                        "x": 2100.629638671875,
+                        "y": 0.2329999953508377,
+                        "z": 4902.96630859375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c078_MobileTile_12_28_0.prefab",
+                    "center": {
+                        "x": 1985.4549560546875,
+                        "y": 0.24799999594688416,
+                        "z": 5728.3662109375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c079_MobileTile_36_7_02.prefab",
+                    "center": {
+                        "x": 7131.26318359375,
+                        "y": 0.2329999953508377,
+                        "z": 2103.699951171875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c080_MobileTile_27_42_0.prefab",
+                    "center": {
+                        "x": 5390.4599609375,
+                        "y": 0.19300000369548798,
+                        "z": 9057.61328125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c081_MobileTile_37_26_0.prefab",
+                    "center": {
+                        "x": 7396.642578125,
+                        "y": 0.24799999594688416,
+                        "z": 4773.4599609375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c082_MobileTile_38_46_0.prefab",
+                    "center": {
+                        "x": 7392.603515625,
+                        "y": 0.2329999953508377,
+                        "z": 9095.48046875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c083_MobileTile_35_41_0.prefab",
+                    "center": {
+                        "x": 7200.24951171875,
+                        "y": 0.19300000369548798,
+                        "z": 7981.392578125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c084_MobileTile_36_50_0.prefab",
+                    "center": {
+                        "x": 7241.7001953125,
+                        "y": 0.24799999594688416,
+                        "z": 9996.0693359375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c085_MobileTile_37_31_0.prefab",
+                    "center": {
+                        "x": 7240.75439453125,
+                        "y": 0.19300000369548798,
+                        "z": 6281.05810546875
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c086_MobileTile_11_49_0.prefab",
+                    "center": {
+                        "x": 2281.656494140625,
+                        "y": 0.24799999594688416,
+                        "z": 9853.73828125
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c087_MobileTile_6_28_02.prefab",
+                    "center": {
+                        "x": 1191.438720703125,
+                        "y": 0.24799999594688416,
+                        "z": 5684.78515625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c088_Tree_0046.prefab",
+                    "center": {
+                        "x": 769.508544921875,
+                        "y": 3.496741533279419,
+                        "z": 1294.8353271484375
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c089_Tree_0092.prefab",
+                    "center": {
+                        "x": -1033.2587890625,
+                        "y": 3.6743412017822267,
+                        "z": 1060.140869140625
+                    }
+                },
+                {
+                    "prefabAsset": "Assets/StreamingZonePrefabs/z11_cairang/z11_cairang_c090_Tree_0788.prefab",
+                    "center": {
+                        "x": -1456.9017333984375,
+                        "y": 3.06254243850708,
+                        "z": 262.663330078125
+                    }
+                }
+            ],
+            "title": "Cái Răng, Chợ Nổi & Đường ngoại ô",
+            "priority": 7,
+            "boundsCenter": {
+                "x": 2423.83349609375,
+                "y": 23.83000373840332,
+                "z": 3900.009521484375
+            },
+            "boundsSize": {
+                "x": 10816.818359375,
+                "y": 135.74000549316407,
+                "z": 12654.62109375
+            },
+            "keepAlwaysLoaded": false,
+            "isDirectLz4": false,
+            "fileBytes": 81093438,
+            "sha256": "3069a13988c1ad897f51b0a20f43e50761473ea60a0e243943a87088bdba5b62"
+        }
+    ]
+}
